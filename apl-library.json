@@ -1,0 +1,20 @@
+{
+  "name": "skylos",
+  "package": "skylos",
+  "version": "1.0.0",
+  "title": "مكتبة skylos — مكتبة skylos للغة APL للغة APL",
+  "description": "مكتبة skylos للغة APL. كلمات عربية للغة APL تلف حزمة skylos.",
+  "entry": "skylos_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "skylos"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "skylos"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-skylos"
+}
